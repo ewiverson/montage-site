@@ -256,7 +256,6 @@ catch (e) { document.documentElement.dataset.theme = 'light'; }
     text-underline-offset: 3px;
   }
   .linklike:hover { color: var(--strong); }
-  .services-note { max-width: 680px; margin-bottom: 24px; }
   #copy-note { min-height: 1.5em; font-size: 14px; color: var(--c-muted2); }
 
   @media (max-width: 700px) {
@@ -286,7 +285,7 @@ catch (e) { document.documentElement.dataset.theme = 'light'; }
 <body>
 <header data-nosnippet>
   <a href="#about">About</a>
-  <a href="#services">Services</a>
+  <a href="#expertise">Expertise</a>
   <a href="#how-i-work">How I work</a>
   <a href="#contact">Contact</a>
   <a href="mailto:eric@montageneuroscience.com?subject=Consulting%20inquiry">Email me</a>
@@ -318,7 +317,7 @@ catch (e) { document.documentElement.dataset.theme = 'light'; }
         </div>
         <div class="about-text">
           <p class="about-intro">I&rsquo;m Eric Iverson. I help engineers and researchers build better outcomes for families like mine. I bring 15+ years of low-noise measurement and modeling to that work.</p>
-          <div class="rows">
+        <div class="rows">
             <div class="row">
               <h3>PhD in Electrical Engineering</h3>
               <p>With more than a decade of research and development in the semiconductor industry</p>
@@ -349,29 +348,30 @@ catch (e) { document.documentElement.dataset.theme = 'light'; }
     </div>
   </section>
 
-  <section class="content" id="services">
-    <h2>Services</h2>
+  <section class="content" id="expertise">
+    <h2>Expertise</h2>
     <div class="section-body">
       <div class="section-clip">
         <div class="rows">
           <div class="row">
-            <h3>Time-series analysis of EEG, iEEG/SEEG, and other physiological signals</h3>
-            <p>Preprocessing, artifact rejection, and quality control; spectral and connectivity feature extraction; and detection of events such as interictal epileptiform discharges and seizures.</p>
+            <h3>Low-noise signal acquisition</h3>
+            <p>Signal acquisition is the foundation of most models, and quality data is as good as gold. Conversely, trying to extract a signal from a lousy data capture can feel like squeezing blood from a stone. That&rsquo;s why I find myself deep in low-noise acquisition system design and troubleshooting. If we can eliminate noise and artifacts during acquisition, we don&rsquo;t need to bend over backwards in the data processing phase and we can dedicate our focus to the signals we want to understand.</p>
+            <p>The best acquisition systems tend to need many experts working together, all using our depths of knowledge in concert. I can help with scoping of signal-chain architecture, electrode and amplifier tradeoffs, noise budgeting, and calibration strategy to meet requirements for noise floor and dynamic range before hardware is committed. I can also help troubleshoot noise, drift, and other problems in acquisition systems you already have running. I want to bring your team&rsquo;s expertise into this discussion so we can drive the design to the best possible outcome.</p>
+          </div>
+          <div class="row">
+            <h3>Time-series and spectral analysis</h3>
+            <p>There are about a million and one different ways we can process your data. We can transform it by Fourier, Welch, or wavelet methods, and we can filter it to attenuate, amplify, or localize different signal sources within it. We&rsquo;ll need to work together to find which techniques fit your problem best. Preprocessing, artifact rejection, feature extraction, and event detection are all things I can help with. I&rsquo;ll want to work with your team to understand the problems they&rsquo;re dealing with, then I can help propose and implement some of the options available to us.</p>
           </div>
           <div class="row">
             <h3>Statistical and simulation modeling</h3>
-            <p>Statistical model calibration, Monte Carlo simulation, rare-event (tail) statistics, and parameter estimation from measured data.</p>
+            <p>In epilepsy care, physicians form a mental model of functional and epileptogenic networks based on their training, research, experience, imaging, and, in small part, the outputs of computational models.</p>
+            <p>Computational models are best approached with careful attention to benchmark selection and the underlying structure of the model. Overfitting and unidentifiability are especially important problems to keep under control now that LLMs have lowered many barriers to algorithm development. I will bring my experience in model development and work with your team&rsquo;s depth of knowledge on the problem to help build or improve a model that can fit your needs.</p>
           </div>
           <div class="row">
-            <h3>Low-noise measurement system design and troubleshooting for biopotential acquisition</h3>
-            <p>Scoping of signal-chain architecture, electrode and amplifier selection, input-referred noise budgeting, and calibration strategy, to meet requirements for noise floor and dynamic range before hardware is committed. I also troubleshoot noise, drift, and other performance problems in acquisition systems you already have running. My measurement background is in semiconductor devices, including test chips with on-chip measurement circuits, and I now apply it to biopotential systems.</p>
-          </div>
-          <div class="row">
-            <h3>Research software and data management</h3>
-            <p>I write Python analysis code and data pipelines, and I&rsquo;m developing tools for loading and exploring BIDS datasets. I can help convert data to BIDS (including iEEG-BIDS) or NWB, prepare datasets for NIH data management and sharing plans, turn laboratory analysis code into documented, tested Python packages, and build database and de-identification tools that are developed and validated on synthetic data, so that no protected health information is accessed.</p>
+            <h3>Software development</h3>
+            <p>I typically use Python to assist with all of the above, and I follow best practices for software architecture, repository management, and test-driven development flow. I am happy to work with your preferred VCS, scripting languages, documentation standards, and content management systems.</p>
           </div>
         </div>
-        <p class="services-note">I also take contract work directly with device, diagnostics, and other neurotechnology companies, under NDA.</p>
         <p class="section-cta"><a class="email-link" href="mailto:eric@montageneuroscience.com?subject=Technical%20requirements">Email me</a></p>
         <div class="section-fade"></div>
       </div>
